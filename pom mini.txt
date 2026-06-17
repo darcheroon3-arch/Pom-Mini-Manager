@@ -1,0 +1,30 @@
+﻿lib/main.dart                      <- Entry point aplikasi
+lib/database/database_helper.dart  <- SQLite database handler
+lib/providers/app_provider.dart    <- State management
+
+lib/models/
+├── audit_log.dart                 <- Model audit log
+├── expense.dart                   <- Model pengeluaran
+├── sale.dart                      <- Model penjualan
+├── stock_input.dart               <- Model stok masuk
+└── models.dart                    <- Export semua model
+
+lib/screens/
+├── main_screen.dart               <- Dashboard utama
+├── pin_screen.dart                <- Login PIN
+├── stock_input_screen.dart        <- Menu isi stok
+├── sales_screen.dart              <- Menu penjualan
+├── expenses_screen.dart           <- Menu pengeluaran
+├── history_screen.dart            <- Riwayat transaksi
+├── reports_screen.dart            <- Laporan
+├── audit_log_screen.dart          <- Riwayat perubahan
+├── backup_screen.dart             <- Backup & restore
+└── settings_screen.dart           <- Pengaturan
+
+lib/widgets/
+├── dashboard_card.dart            <- Widget kartu dashboard
+└── low_stock_banner.dart          <- Banner stok menipis
+
+lib/utils/
+└── helpers.dart                   <- Format helper & konstanta
+
